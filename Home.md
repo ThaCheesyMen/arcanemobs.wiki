@@ -12,7 +12,7 @@ Welcome to the **ArcaneMobs** official wiki! This plugin brings RPG mechanics to
 - An interactive quest system
 - A virtual economy powered by Arcane Coins
 
-> 🔄 Current Version: **Alpha**
+> 🔄 Current Version: **V1.0.1 Alpha**
 >  
 > 💬 [Join our Discord](https://discord.com/invite/g7wG4MwfJn) to report bugs, suggest features, or get help!
 
