@@ -54,7 +54,7 @@ Zombie:
     effect: POISON
     chance: 0.2
     duration: 60
-    amplifier: 1
+    amplifier: 1'
 
 
 
