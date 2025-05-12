@@ -48,7 +48,7 @@ ArcaneMobs are enhanced versions of vanilla mobs that dynamically scale based on
 
 ### Configurable On-Hit Effects (Experimental)
 Defined in `mobeffects.yml`:
-```yml
+`yml
 Zombie:
   1-10:
     effect: POISON
