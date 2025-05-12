@@ -54,7 +54,52 @@ Zombie:
     effect: POISON
     chance: 0.2
     duration: 60
-    amplifier: 1'
+    amplifier: 1`
+
+
+## 📜 Quest System
+
+ArcaneMobs includes a full-featured questing system!
+
+### Starting Quests:
+
+Use `/quest` or `/quest list` to open the Quest GUI.
+
+* Accept or abandon quests via the GUI
+* Track objectives, rewards, and completion status
+
+### Predefined Quests:
+
+* Zombie Hunter
+* Spider Slayer
+* Witch Hunt
+* Piglin Patrol
+* ...and more!
+
+Quests reward XP and **Arcane Coins**.
+
+
+## 💰 Arcane Coin Economy
+
+Arcane Coins are custom Gold Nuggets used as currency.
+
+* Dropped by ArcaneMobs (scaled by mob level)
+* Auto-converted into virtual balance on pickup
+
+### Player Commands
+
+* `/am balance` – Check your balance
+* `/am pay <player> <amount>` – Send coins
+
+### Admin Commands
+
+* `/am eco <give|take|set> <player> <amount>` – Manage balances
+
+---
+
+## ⚙️ Admin Commands & Permissions
+
+### Main Commands
 
 
 📜 Quest System
