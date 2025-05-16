@@ -31,6 +31,8 @@ As players level up, they gain **skill points** to allocate into:
 - ❤️ **Health** – Increases max HP  
 
 ### Commands
+- `/am` – Main command
+- `/am spawn <entity> <level>` – Spawn a Arcane Mob of a specific level    
 - `/skills` – View current stats  
 - `/skills spend <skill>` – Spend a skill point  
 
